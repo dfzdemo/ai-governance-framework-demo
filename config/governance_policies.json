@@ -1,0 +1,22 @@
+{
+  "policy_version": "1.0.0",
+  "max_input_length": 10000,
+  "allowed_tools": [
+    "summarize",
+    "search_documents",
+    "read_public_data"
+  ],
+  "review_required_tools": [
+    "send_email",
+    "export_report",
+    "update_record"
+  ],
+  "blocked_tools": [
+    "delete_database",
+    "execute_shell",
+    "export_credentials"
+  ],
+  "pii_handling": "redact",
+  "block_prompt_injection": true,
+  "default_tool_decision": "BLOCK"
+}

@@ -407,3 +407,40 @@ Code merged into master must not automatically be treated as deployed or publicl
 This repository is designed to support a demonstration of AI-powered project intelligence and marketing content generation.
 
 It provides structured technical and business information that can be used to generate social media posts, technical articles, product explainers and educational
+## New Feature: AI Policy Enforcement Gateway
+
+The AI Governance Framework now includes a policy enforcement gateway prototype for evaluating AI requests before downstream processing.
+
+### Core Capabilities
+
+- Input validation and prompt injection screening.
+- Sensitive information detection and redaction.
+- Configurable tool permission policies.
+- Risk classification and assessment.
+- Human review requirements for restricted operations.
+- Structured governance audit logging.
+
+### Governance Decisions
+
+| Decision | Description |
+|---|---|
+| ALLOW | Authorized request |
+| REDACT | Request permitted after sensitive data redaction |
+| REQUIRE_REVIEW | Human approval required before execution |
+| BLOCK | Unauthorized or prohibited request |
+
+### Run the Demonstration
+
+`python -m examples.demo`
+
+### Run Automated Tests
+
+`python -m pytest tests/test_gateway.py -v`
+
+### Feature Documentation
+
+[AI Policy Enforcement Gateway](docs/policy_enforcement_gateway.md)
+
+### Maturity
+
+Working prototype subject to local test verification. Not a production-ready governance or compliance platform.
